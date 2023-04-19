@@ -1,1 +1,1 @@
-DepGraph: Towards Any Strcutural Pruning
+Towards Any Structural Pruning
