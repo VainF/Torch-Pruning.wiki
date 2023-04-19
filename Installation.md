@@ -9,7 +9,7 @@ pip install -r requirements.txt  # install dependencies
 
 * Through pip:
 ```bash
-pip install torch-pruning
+pip install --upgrade torch-pruning
 ```
 * Manually Installation:
 ```bash
