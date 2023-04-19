@@ -22,5 +22,5 @@ python -c "import torch_pruning"
 
 ### Uninstall
 ```bash
-pip uninstall mqbench
+pip uninstall torch_pruning
 ```
