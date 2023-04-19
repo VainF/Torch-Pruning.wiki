@@ -1,4 +1,0 @@
-# Documentation
-
-## Installation
-## Get Started
