@@ -1,6 +1,5 @@
-## Setup Torch-Pruning
-
 ### Install
+
 * Through pip:
 ```bash
 pip install torch-pruning
