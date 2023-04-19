@@ -1,3 +1,9 @@
+### Requirements
+Torch-Pruning only relies on PyTorch and Numpy. If you are interested in the benchmark, additional packages are required.
+```bash
+pip install -r requirements.txt  # install dependencies
+```
+
 ### Install
 
 * Through pip:
@@ -8,7 +14,6 @@ pip install torch-pruning
 ```bash
 git clone https://github.com/VainF/Torch-Pruning.git
 cd Torch-Pruning                 # change dir to torch_pruning
-pip install -r requirements.txt  # install dependencies
 python setup.py install          # install torch_pruning
 ```
 * Or just copy the Torch-Pruning/torch_pruning module into your own projects.
