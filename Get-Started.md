@@ -1,4 +1,4 @@
-## Pruning in just 3 lines
+### Pruning in just 3 lines
 
 ```python
 import torch
