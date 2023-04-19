@@ -1,6 +1,6 @@
 ### Requirements
 Torch-Pruning only relies on PyTorch and Numpy. PyTorch>=1.12 is recommended. 
-If you are interested in the benchmark, additional packages are required.
+If you are interested in the benchmark in this repository, additional packages are required.
 ```bash
 pip install -r requirements.txt  # install dependencies
 ```
