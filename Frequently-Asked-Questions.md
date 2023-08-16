@@ -1,5 +1,3 @@
-## FAQ
-
 **Q: Fail to load the pruned model.**   
 **A:** When using TP, your model's architecture will be altered, rendering the original structure defined in your .py file incompatible. Consequently, it becomes necessary to store the entire model object using ``torch.save(model, PATH)`` rather than solely utilizing ``torch.save(model.state_dict(), PATH)``. This modification ensures that the model can be successfully reloaded through ``model = torch.load(PATH)``.
 
