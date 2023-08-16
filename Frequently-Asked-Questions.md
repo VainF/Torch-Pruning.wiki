@@ -12,7 +12,8 @@
 **Q: KeyError during pruning.**  
 **A:** TP relies on AutoGrad for tracing the computational graph. Therefore, please ensure that all layers are executed in the forward pass, and that all parameters have ``.requires_grad=True``.
 
-
+Q: The model remains unaltered after pruning
+A: Please verify that your model is not being executed within a ``torch.no_grad()`` context. Additionally, ensure that all parameters have  ``.requires_grad=True`` in order to facilitate network tracing.
 
 
 
